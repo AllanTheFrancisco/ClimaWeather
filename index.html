@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consulta Climatica Profissional</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+    <div class="main-wrapper">
+        <div class="container">
+            <header>
+                <i class="fas fa-cloud-sun logo-icon"></i>
+                <h1>Sistema de Consulta Climática</h1>
+            </header>
+            
+            <div class="search-box">
+                <input type="text" id="cityInput" placeholder="Digite o nome da cidade...">
+                <button id="searchWeather">
+                    <i class="fas fa-search"></i> Buscar
+                </button>
+            </div>
+            
+            <div class="results-container">
+                <p id="loading" class="hidden">
+                    <i class="fas fa-spinner fa-spin"></i> Carregando...
+                </p>
+                <div id="weatherResult" class="weather-card hidden">
+                    </div>
+            </div>
+        </div>
+
+        <aside class="info-sidebar">
+            <h3><i class="fas fa-lightbulb"></i> Dica do Dia</h3>
+            <p>Mantenha-se hidratado! Em dias quentes, a umidade pode fazer a temperatura parecer ainda maior. Verifique sempre a previsão antes de planejar atividades ao ar livre.</p>
+        </aside>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
